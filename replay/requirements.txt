@@ -1,0 +1,6 @@
+# Tested with CPython 3.12.14, x86-64 Windows. No access tokens are needed.
+numpy==2.3.5
+scipy==1.17.0
+nibabel==5.5.0
+packaging==26.4
+typing-extensions==4.16.0

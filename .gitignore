@@ -23,3 +23,17 @@ Thumbs.db
 raw/
 private/
 cache/
+.ruff_cache/
+.pytest_cache/
+*.dat
+*.svd
+*.1D
+*.first8192
+*.gii
+*.elc
+*.tar.gz
+*.partial
+*.part
+sub-*/
+build/
+template/

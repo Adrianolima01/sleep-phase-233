@@ -4,3 +4,5 @@
 *.png binary
 source/*.csv -text !eol whitespace=cr-at-eol
 source/*.json -text !eol whitespace=cr-at-eol
+review/clock.csv -text !eol whitespace=cr-at-eol
+review/geometry.csv -text !eol whitespace=cr-at-eol

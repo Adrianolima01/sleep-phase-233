@@ -1,4 +1,4 @@
-"""Render a four-page review draft. Windows Segoe UI, Georgia and ReportLab 4.4.9."""
+"""Render a five-page review draft. Windows Segoe UI, Georgia and ReportLab 4.4.9."""
 from pathlib import Path
 import csv,sys,statistics,json
 from reportlab.pdfgen import canvas
@@ -19,7 +19,7 @@ teal='#006C61';mint='#E3F3ED';rust='#AE3F22';peach='#F9E9E2';paper='#FDFCF9';clo
 c=canvas.Canvas(str(dest),pagesize=(W,H),invariant=1,pageCompression=1)
 c.setTitle('Does sleep EEG predict MRI phase at the same moment?')
 c.setSubject('An exploratory response to Claude Conjecture 233 using two sleepers')
-c.setAuthor('Phase 233 research project')
+c.setAuthor('Adriano Lima')
 c.setCreator('Phase 233 project, ReportLab')
 c.setDateFormatter(lambda *args:'D:20261219')
 def tab(k):return list(csv.DictReader((root/'measured'/(k+'.csv')).read_text(encoding='utf8').splitlines()))
@@ -63,8 +63,8 @@ def start(i,word):
     txt(E,34,word,8.8,'M',gray,'right')
     ln(L,45,E,45)
     ln(L,778,E,778)
-    txt(L,797,'DRAFT FOR REVIEW     /     19 DEC 2026',8.2,'B',gray)
-    txt(E,797,f'CLAUDE CONJECTURE #233       {i} / 4',8.2,'B',gray,'right')
+    txt(L,797,'ADRIANO LIMA    /    REVIEW DRAFT    /    19 DEC 2026',8.2,'B',gray)
+    txt(E,797,f'CLAUDE CONJECTURE #233       {i} / 5',8.2,'B',gray,'right')
 def title(y,val,sz=23.3):txt(L,y,val,sz,'G',ink,limit=528)
 def heading(y,val):txt(L,y,val,15.4,'G',ink,limit=528)
 def mini(y,val,x=L,color=teal):txt(x,y,val,8.5,'B',color)
@@ -152,7 +152,7 @@ rows=[]
 for key,label in [('cv_ppm','Fit on the other time blocks'),('plus06_ppm','Fix at +0.60'),('minus06_ppm','Fix at -0.60'),('other_ppm','Transfer from the other sleeper')]:
     u=get('held_predictions',model='Z',metric=key)
     rows.append([label]+[s(float(u[field])) for field in ('S1a','S1b','S2','mean')])
-table(566,['Coefficient for the distributed field','First','Second','Sleeper 2','Mean'],rows,[52,319,389,477,559],22.4)
+table(566,['Coefficient for the distributed field','Sleeper 1 · a','Sleeper 1 · b','Sleeper 2','Mean'],rows,[52,319,389,477,559],22.4)
 foot(697,'Positive values mean lower squared error in parts per million. The first two columns of numbers belong to one sleeper. The mean gives each person equal weight. A 1 ppm reduction equals 0.0001% of baseline squared error.',716)
 para(739,'A known +0.60 addition changed the stricter fitted slopes by +0.595 to +0.599. Subtracting two fits on the same background cancels noise. This check cannot establish that a natural signal of that size would be detectable.',sz=9.8,lead=13.4,stop=770)
 end()
@@ -193,9 +193,57 @@ box(676,82,'CAN THE CALCULATION DISTINGUISH DIRECTIONS?',
     'Adding +0.60 along Z shifted its fitted slope by +0.595 to +0.599. Changes along X and Y stayed below 0.0005 in absolute size. The software separated this known addition, but we still lack an independent calibration of the scanner sign, head orientation and precise timing.',True)
 end()
 
-start(4,'04    /    INTERPRETATION')
+start(4,'04    /    RETROSPECTIVE CHECKS')
+title(82,'Does the timing peak survive the controls?',22.6)
+def extra(name):
+    with (root/'review'/(name+'.csv')).open(encoding='utf8',newline='') as f:
+        return list(csv.DictReader(f))
+levels=('plane','quadratic_pc3')
+lagdata=extra('timing_sensitivity')
+series=[[r for r in lagdata if r['adjustment']==k and r['ms']!='cycle'] for k in levels]
+assert all(len(v)==17 for v in series)
+assert [r['ms'] for r in series[0]]==[r['ms'] for r in series[1]]
+for rows,rank in zip(series,[1,10]):
+    true=next(float(v['mean']) for v in rows if v['ms']=='0')
+    assert 1+sum(abs(float(v['mean']))>abs(true) for v in rows)==rank
+para(109,'In the 56-channel model, zero delay ranked first of 17 by absolute slope with standard adjustment. It ranked tenth with stricter adjustment. The comparison uses the same three windows as the earlier tests.',sz=11.65,lead=16.0,font='M',color=ink,stop=150)
+mini(176,'SIGNED SLOPE    /    EQUAL WEIGHT PER SLEEPER')
+for x0,col,label in [(355,teal,'Standard'),(455,rust,'Stricter')]:
+    rect(x0,169,8,8,col)
+    txt(x0+13,176,label,9.05,'M',ink)
+bx=85
+dx=28.96
+h0=270
+unit=3.65
+rect(bx+8*dx-13,190,26,164,'#E5EBEB')
+for val in [-20,-10,0,10,20]:
+    yy=h0-val*unit
+    ln(67,yy,563,yy,gray if not val else faint,.75 if not val else .55)
+    txt(59,yy+3,str(val),8.7,'N',gray,'right')
+for i,(old,new) in enumerate(zip(*series)):
+    x=bx+i*dx
+    for xx,k,col in [(x-4.4,old,teal),(x+4.4,new,rust)]:
+        v=float(k['mean'])
+        rect(xx-3.4,min(h0,h0-v*unit),6.8,abs(v)*unit,col)
+    txt(x,365,old['ms'],8.1,'N',ink if i==8 else gray,'center')
+txt(314,383,'EEG offset from slice timing (ms)    /    offsets spaced equally on the page',8.7,'M',gray,'center')
+para(407,'The standard slope at zero delay was +15.794. At +4 ms it was +15.790. No single window peaked at exactly zero. The stricter fit had its largest absolute slope at +250 ms. These exploratory comparisons cannot establish a physiological delay.',sz=10.1,lead=14,stop=442)
+heading(474,'Which spatial adjustment changed the result?')
+steps=extra('spatial_steps')
+tabrows=[]
+for key,label in [('plane','Standard plane'),('quadratic','Add curvature'),('quadratic_pc3','Add three calibration patterns')]:
+    v=[r for r in steps if r['adjustment']==key]
+    z=[float(r['nominal']) for r in v]
+    tabrows.append([label]+[s(q) for q in z]+[s(mean(z))])
+table(490,['Terms removed per slice','Sleeper 1 · a','Sleeper 1 · b','Sleeper 2','Mean'],tabrows,[52,318,390,475,559],21.5)
+para(599,'Curvature terms reduced the mean slope to +3.67. Calibration patterns brought it to -3.14. Allowing for the slice tilt recorded in the image headers also gave a reversal, from +14.46 to -3.89. The header alone cannot establish the physical field direction.',sz=10.25,lead=14.1,stop=638)
+box(653,103,'WHY A WEAK EFFECT IS STILL POSSIBLE',
+    'Inserting a field that matched our model changed the fitted slope by about +0.60. The same background appeared in both fits and canceled by subtraction. With the EEG shifted in time, slopes varied far more, with standard deviations of 7.15 and 5.06. A natural signal has no paired recording with just that signal removed.',True)
+end()
+
+start(5,'05    /    INTERPRETATION')
 title(82,'How unusual was the timing result?',24.0)
-para(109,'The 56-channel prediction gave the strongest timing result. The two windows from the first sleeper contributed most of the apparent advantage. Comparing several candidate patterns makes that result less unusual.',sz=11.3,lead=15.7,font='M',color=ink,stop=149)
+para(109,'With standard adjustment, the 56-channel result looked unusual among shifted comparisons. That advantage weakened when we considered all six candidate patterns. With stricter adjustment, 52.21% of shifts matched or exceeded the absolute slope.',sz=11.3,lead=15.7,font='M',color=ink,stop=149)
 heading(177,'Two retrospective checks on the same three windows')
 z=get('timing',metric='slope',model='Z')
 for y,h,t,b in [
@@ -216,10 +264,11 @@ for i,(n,label,body) in enumerate(steps):
     dot(53,yy+5,9,teal);txt(53,yy+8,n,9.5,'B',white,'center')
     txt(72,yy+2,label,10.6,'B',ink)
     para(yy+16,body,72,497,9.7,13.1,stop=yy+43)
-box(595,64,'CONCLUSION','We tested timing and field direction in human sleep. These results cannot establish a neuronal cause or exclude a weak effect. The remaining participants’ sleep phase stays blind.')
+box(595,64,'CONCLUSION','We could not identify a neuronal cause or rule out a weak effect. The project code can rebuild the analysis from the public recordings and published derivatives. Other sleepers’ phase remains blind.')
 mini(678,'DATA AND READING    /    CLICK TO OPEN')
 link(L,695,'[1] Anthropic, Claude Conjectures #233. Original analysis and revised caveats.',
      'https://conjectures.claude.com/genome-gazing/233',9.1)
+link(417,695,'Project code and data instructions','https://github.com/Adrianolima01/sleep-phase-233/tree/v0.2.0',9.1,153)
 link(L,711,'[2] Picchioni, Duyn and de Zwart. OpenNeuro ds005127 v2.0.3. Selected windows and derived measures.',
      'https://doi.org/10.18112/openneuro.ds005127.v2.0.3',9.1,451)
 link(514,711,'CC BY 4.0','https://creativecommons.org/licenses/by/4.0/',9.1)
@@ -227,6 +276,6 @@ link(L,727,'[3] Acquisition methods','https://doi.org/10.1016/j.jneumeth.2018.09
 link(168,727,'[4] Source ambiguity','https://sciscape.io/p/ce9cbd68fe148011c068a8eaca94ae8f94faab6f31a63745299647011ff2949e',9.1)
 link(278,727,'[5] Alternative frontal test','https://sciscape.io/p/e125ad8bc8cfafd0b02735ff341752452c04827e5fdb8ca6bdc5205414563c58',9.1)
 link(417,727,'[6] Detection limits','https://sciscape.io/p/ff0b662b2bac010117d93574629d883ea189fef96135bf5bb2d0be7cf4bd5401',9.1)
-foot(748,'Items 4 to 6 are public working reports. This is an exploratory reanalysis on the same scanner. The initial target list, plan and code were frozen locally. OpenAI Codex assisted with analysis, verification and drafting.',766)
+foot(748,'Items 4 to 6 are working reports. We fixed the initial windows, plan and code locally. The follow-up timing tests came later. OpenAI Codex assisted with implementation, analysis, verification and drafting.',766)
 end()
 c.save()

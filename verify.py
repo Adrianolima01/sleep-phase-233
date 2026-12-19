@@ -186,4 +186,6 @@ if __name__=='__main__':
     claim_checks(data)
     direction_audit()
     source_checks()
+    import review_check
+    review_check.run()
     print('Verified using aggregate statistics only.')

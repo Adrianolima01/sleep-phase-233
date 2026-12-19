@@ -1,6 +1,10 @@
 # Methods and verification
 
-[Overview](README.md) · [Response](Response.md) · [Supplement on source models](Source_model.md)
+[Overview](README.md) · [Response](Response.md) · [Technical review](review/README.md) · [Supplement on source models](Source_model.md)
+
+## Rebuild from the public recordings
+
+The [recording replay](replay/README.md) starts with OpenNeuro's complex NIfTI scans and corrected EEG, timing markers, physiology, scoring and motion derivatives. It reselects the 26 EEG windows, builds the head models and fields, fits the three sleep windows and 12 awake controls, and reconstructs the tables and figure. It uses the five [locally frozen modules](provenance/README.md) with the dependencies in this checkout. The parent project and any earlier working cache are unnecessary. Use this route to check preprocessing and the fits to the images. The dataset authors’ coil reconstruction and EEG artifact correction are upstream.
 
 ## Reproduce the checks without raw data
 
@@ -10,7 +14,7 @@ From the folder containing this file, use Python 3.12 with NumPy. The verified e
 python -B verify.py
 ```
 
-This verifies the file hashes, rebuilds the decision and main statistics, checks 36 train/test comparisons, recomputes the timing fractions by two methods, refits direction comparisons to equivalent small matrices and reconstructs 416 model bounds. Allow roughly 1 GB of free memory. Run without Python's optimization flags so checks remain enabled. This is a numerical replay of saved summaries. It cannot check raw acquisition, preprocessing or the validity of the biological assumptions. Hashes detect file changes relative to this copy. They do not authenticate an analysis date.
+This verifies the file hashes, rebuilds the decision and main statistics, checks 36 train/test comparisons, recomputes the timing fractions by two methods, refits direction comparisons to equivalent small matrices and reconstructs 416 model bounds. It also checks the [retrospective calculations](review_check.py) from their matrix products. Allow roughly 1 GB of free memory. Run without Python's optimization flags so checks remain enabled. This numerical replay of saved summaries skips preprocessing and image fitting. Hashes detect file changes relative to this copy. They do not authenticate an analysis date.
 
 For new copies of the result tables, choose **fresh** destination directories.
 
@@ -21,7 +25,9 @@ python -B direction_check.py ../new_directions
 
 Omitting the directory compares against `measured/`. To regenerate the PDF, use Windows with Segoe UI, Georgia, Consolas and ReportLab 4.4.9, then run `python -B render.py ../review_copy.pdf`. The PDF is laid out separately from the shorter Markdown text.
 
-The provenance scripts below document upstream processing for readers who already have the original local research archive. This public repository does not distribute the parent project or the recording cache. Neither is needed for `verify.py`. The first command reads tables and verifies the 100 locally frozen artifacts and the order of the recorded timestamps. The second also requires the earlier processed EEG and geometry cache `c` and the original project's scientific Python dependencies. See that project's `REPLAY.md`. These commands read no sleep images.
+### Optional historical comparison
+
+Only the following two historical commands require the original local archive. They are unnecessary for either replay above. The first exported the summaries after checking 100 frozen artifacts and local event order. The second compared the model supplement against 96 earlier cases in the original processed cache. The current [recording replay](replay/run.py) instead computes the model from newly generated EEG and geometry files, then compares the final results against the supplied supplement.
 
 ```text
 python -B provenance/extract.py ../Phase233 ../new_inputs
@@ -32,7 +38,7 @@ python -B provenance/source_check.py ../Phase233 ../c ../new_model
 
 See [the public plan excerpt and original analysis code](provenance/README.md). The original local project contains `direct/PLAN.md`, `direct/freeze.json` and `direct/results/acquisition.json`. The plan, code, three windows and awake results were hashed locally before acquiring the three sleep series. There was no independent timestamp or public registration. We analyzed only the selected windows. Both sleepers had contributed EEG to earlier exploratory work. No other person's sleep phase was opened in this project.
 
-The frontal screen, both spatial adjustments, direction slopes, matched swap, time offsets, half waves, fixed coefficients and paired additions were in the local plan. The extra comparisons are exploratory. [Scope](SCOPE.md), [spatial decomposition](MEASURED_NOTE.md), [direction comparison](DIRECTION_NOTE.md) and [coefficient transfer](TRANSFER_NOTE.md) document how those questions arose. This package operates on derived summaries and previously processed EEG designs.
+The frontal screen, both spatial adjustments, direction slopes, matched swap, time offsets, half waves, fixed coefficients and paired additions were in the local plan. The extra comparisons are exploratory. [Scope](SCOPE.md), [spatial decomposition](MEASURED_NOTE.md), [direction comparison](DIRECTION_NOTE.md) and [coefficient transfer](TRANSFER_NOTE.md) document how those questions arose. The [retrospective review](review/README.md) adds a 17-delay distributed comparison, stepwise spatial adjustments, header rotation, matched and mismatched inserted fields, a second implementation and a raw EEG trigger check. Those analyses used the same three sleep windows.
 
 ## Measurement
 
@@ -55,6 +61,8 @@ The frontal screen, both spatial adjustments, direction slopes, matched swap, ti
 | Did alternative currents matter? | A and B gave opposite signed slopes in each of the three windows. Their group summaries had the same sign. See `measured/measurements.csv`. The two fitted half-wave slopes for F also disagreed in sign in the group. |
 | Are the awake comparisons equivalent? | No. The 12 awake backgrounds were paired with separate EEG. Four showed Z sign changes after strict adjustment, including two positive-to-negative changes. These recordings differ in duration and condition. `measured/context.csv` gives descriptive context. |
 
+The [single-axis prediction check](review/orientation.csv) tests a different baseline from the conditional direction transfer above. It compares D with D plus Z in held-out time blocks. Under stricter adjustment, the fitted Z coefficient increased error in each window. Fixing Z to +0.60 instead saved an average of 0.24 ppm. In contrast, the conditional transfer calculation fits the remaining directions on the target data. The sign of the prediction gain need not agree across these estimators.
+
 ## Timing comparisons
 
 The matched swap pairs differences at least 18 seconds apart, minimizing discrepancies in heartbeat, pulse oximeter and breathing phases at both ends across slices. Artifacts varying between cycles can persist in the true-time fit. The separate circular shifts use offsets 6 through 169 inclusive out of 175, leaving the nuisance model and D unshifted. The original 50,000 draws with seed 233147 set the frontal absolute 95th percentile at 17.70. The complete grid gives 17.64 and leaves the decision unchanged.
@@ -68,3 +76,5 @@ The [separate axis score](measured/axes.csv) compares standardized absolute Z wi
 The starting point was a feasibility pilot on EEG timing and awake controls. The [original conjecture](https://conjectures.claude.com/genome-gazing/233) and [related reports](Response.md#data-and-context) provide context. The analysis uses the same public data with a different model. We make no claim of priority or independent replication. OpenAI Codex implemented and ran the analysis, checked results and drafted the text under the project owner’s direction.
 
 Selected data and derived statistics from Dante Picchioni, Jeff H. Duyn and Jacco A. de Zwart, [OpenNeuro ds005127 v2.0.3](https://doi.org/10.18112/openneuro.ds005127.v2.0.3), [acquisition paper](https://doi.org/10.1016/j.jneumeth.2018.09.019). The pinned [LICENSE](https://github.com/OpenNeuroDatasets/ds005127/blob/d2514e77f6aec06b912ec366536d9bc08a62dc92/LICENSE) specifies [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) while [dataset metadata](https://github.com/OpenNeuroDatasets/ds005127/blob/d2514e77f6aec06b912ec366536d9bc08a62dc92/dataset_description.json) lists CC0. This package follows the attribution file. We selected excerpts, processed signals, derived models, combined measurements and replaced recording identifiers with local labels. No endorsement is implied. No individual images, waveforms or template files are included.
+
+The [manifest and file checksums](replay/selection.json) allow matching to public recordings. Keep local caches and working outputs private. The [FieldTrip template sources](replay/README.md#data-and-templates) retain their own terms. The [MIT license](LICENSE) covers the project code. Please [cite this software](CITATION.cff) and credit the data and template providers separately.

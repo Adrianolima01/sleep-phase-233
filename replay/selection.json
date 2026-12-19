@@ -1,0 +1,1328 @@
+{
+  "dataset": "10.18112/openneuro.ds005127.v2.0.3",
+  "commit": "d2514e77f6aec06b912ec366536d9bc08a62dc92",
+  "annex_sha256": "f4230103c4342ad1723cbbb254dd889a4b1728a1d5cf044ced77cec0075dde50",
+  "windows": [
+    {
+      "code": "W01",
+      "person": "P01",
+      "group": "primary",
+      "start": 100,
+      "volumes": 388,
+      "excerpt_digests": {
+        "signal": "5090b571b67e590967da8b1332c1157bd8dd12954bf109af4f501369a32ce13a",
+        "physio": "9badef9d6a0cb5d357f87df7df6c5d25c0f6838427698f4f573cd73bdc97a772"
+      },
+      "control": "R01",
+      "control_key_hash": "d1c6e04411032ec91efe5e9dca4b679e76d9e31a832a1f96ea93e904669d22b8",
+      "run_key_hash": "947e4665c32d134ad52ec40ceb6131d5bb24d25024b0ecea758c619af72db726",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "75828d253b5e84d76e1cb8012ba1aa0f9c7f09e1659bb362979266bcc1b0b882"
+        },
+        "markers": {
+          "bytes": 162173,
+          "sha256": "9676eab6e55e734f6a2de5d7d7ae8919653a1c8c34a995a43ef53f5634b29efe"
+        },
+        "signal": {
+          "bytes": 81250000,
+          "sha256": "65a32ad0d215ae68c7b53d6f25aabc2735abaa6bcf3f76dbb890e94482b078f3"
+        },
+        "motion": {
+          "bytes": 20952,
+          "sha256": "16564dc79aabaf8f5a1d6c4a3b2e951a7ad8613fa159253107956df0f3fbe26f"
+        },
+        "physio": {
+          "bytes": 46010753,
+          "sha256": "d289a6ad069b74cf7509ae487324bcd863a80d9b48c0fd5fc3d76da20e582422"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "c0666bac381845eabe45ddca39bce8b96143657ca0585967b0a6c68dc28be832"
+        },
+        "rawmarkers": {
+          "bytes": 36874,
+          "sha256": "2a58a5ee2a14190683bb98b5a1759fc92bb3246c534435b38c05232c06e86869"
+        },
+        "score": {
+          "bytes": 521,
+          "sha256": "5aac975c2a2efddfbad822d3b3d843c3e23948e6e376ff0891f34a9ece7b2c82"
+        },
+        "rest": {
+          "bytes": 261608410,
+          "sha256": "4f02f7947aa53bb254a51e268deb541ec22f3727a0ed8f7875db1157fadc7f38"
+        }
+      }
+    },
+    {
+      "code": "W02",
+      "person": "P02",
+      "group": "primary",
+      "start": 185,
+      "volumes": 414,
+      "excerpt_digests": {
+        "signal": "e3a1152980355b5fd6bb72f72b82790344bab7989ef1b28e4c562c3f50a330e4",
+        "physio": "31b1f305b2f002e0893eb906009c833956c3909c816a35be3bb6f7f69267e170"
+      },
+      "control": "R02",
+      "control_key_hash": "335cebf00b9b7ceed149403c43c5ba996206e32f64b99f06d66f8514a4fafe6e",
+      "run_key_hash": "7770caaa05cd670f0f9dee370f62b52127c608b422f6180ba9419655cc905c52",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "e3ee039183aea729afe328d41a5b921329cc3b691f8f5c4ef1d1ac6138aa8369"
+        },
+        "markers": {
+          "bytes": 186057,
+          "sha256": "bf2d24b49324b694fb8ebcf90b3f71485dc1e2fa3769eca566ba2009f1fa1155"
+        },
+        "signal": {
+          "bytes": 89528400,
+          "sha256": "2e0fdd5b4efd8de389e50d505fb790631bd144f3befc507461b13c25b600c8c0"
+        },
+        "motion": {
+          "bytes": 22356,
+          "sha256": "792f5b4415d00c4b72f280c2e81c59546bb28e4188ef5aa82d48bef15fc8df8c"
+        },
+        "physio": {
+          "bytes": 38491661,
+          "sha256": "61a116acbd85ee0d6a1f88441120c721d3cf29a4f8cb96917e24a467489d2f95"
+        },
+        "rawheader": {
+          "bytes": 13104,
+          "sha256": "f84991eecbd8f5d4c5533331508cba547caab4da8b54162a16f6c8f24ea5f386"
+        },
+        "rawmarkers": {
+          "bytes": 40277,
+          "sha256": "49fcf36a32153c26838ba9d3c4b223ec90452baf96a6ecf33ce544f594f7492d"
+        },
+        "score": {
+          "bytes": 569,
+          "sha256": "fcca243e7b0d8290466824c6f21479f96d4e7f97b884e817f2bb7d157eeb96d7"
+        },
+        "rest": {
+          "bytes": 261664746,
+          "sha256": "fcbe7d5e3a908dd562278110a63fadf3be07c5795a2ee0b27d7336a0cdb1794e"
+        }
+      }
+    },
+    {
+      "code": "W03",
+      "person": "P03",
+      "group": "primary",
+      "start": 712,
+      "volumes": 2112,
+      "excerpt_digests": {
+        "signal": "fc5dd1d5e659ac15031a23c04eb2d374b8f745668e7a9cd46ff0c67d17afff5f",
+        "physio": "60e8c3a7b82f51e4b273f6b31f0721f999a513eb05803cc34847c5a6aac7c4c4"
+      },
+      "control": "R03",
+      "control_key_hash": "38beffb455cf94c0af2f91a34155efe8851e93e067176a5d3ef7f52b9357024d",
+      "run_key_hash": "223d2ff954d0c8ecf0a0f5fd89bba388a27c36714e50b031276447bb6dff93da",
+      "files": {
+        "header": {
+          "bytes": 3935,
+          "sha256": "7a332fdbd00de7ce0e5808ff52b2c93ed41fe9d73799daf9c50f512e82792ab3"
+        },
+        "markers": {
+          "bytes": 1145545,
+          "sha256": "660a7199c004f0122e42225f0e7855bec250ace6751b47954337b790202cfdbe"
+        },
+        "signal": {
+          "bytes": 417307800,
+          "sha256": "3335e4330d636f93c5585fe56706a6d556eb222d7802ff3b061da3619dddb84e"
+        },
+        "motion": {
+          "bytes": 114048,
+          "sha256": "4571812489ceaeebc0fc3dbd6c1153f90e62ddb6276182ead7f1483dade15ddb"
+        },
+        "physio": {
+          "bytes": 180283941,
+          "sha256": "be4ad76a9d532311399399c049f37ace82549e66e53b75821853143cb31d7f2a"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "fde1238c0098a8a8a4ecaf4dacf9ae05b703b8fe9d0b672f997b71150f58bab6"
+        },
+        "rawmarkers": {
+          "bytes": 199991,
+          "sha256": "73dc9535f5e4091aafe1fb304d0c40a9bbc11edb911bad8d68447ae9d3dbc753"
+        },
+        "score": {
+          "bytes": 2597,
+          "sha256": "e06a6e047b3ecb228909859fb99dd391954dd354dbc9344c7dd8c926f4e004ae"
+        },
+        "rest": {
+          "bytes": 261702130,
+          "sha256": "fcc9e2556217b11903200516c640cd044aaae227558598983d87b9a497afa869"
+        }
+      }
+    },
+    {
+      "code": "W04",
+      "person": "P04",
+      "group": "primary",
+      "start": 251,
+      "volumes": 473,
+      "excerpt_digests": {
+        "signal": "290914a3c09c876309ae3be4408343e7a245964446ced973bff086fdc87ec606",
+        "physio": "b8af0c18377830a653927fcfc1e594cf446caea9f7bc5a8014a082f4f314d3d3"
+      },
+      "control": "R04",
+      "control_key_hash": "d1b39f36cd4e93ca99d247a826eceb95198ddf81c075e7598402f31edca7089d",
+      "run_key_hash": "dfeff7d667a9ca98e7c59d41d190dac9e85f05d224f26ed0b12ff287ab4e15bd",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "7afc66a5da6710e9a5acb2293bd788a4bb14a285f05600eefdc06b11f54f9ceb"
+        },
+        "markers": {
+          "bytes": 246968,
+          "sha256": "1574acbef8f48d7143028bf68ce7224a7ff64c814289f11b251f631323114aa7"
+        },
+        "signal": {
+          "bytes": 102216400,
+          "sha256": "5bdd385d9a3f5c6fe40153ab2dd37aeec14b41e0e4d9c4d33573d9050efb83b9"
+        },
+        "motion": {
+          "bytes": 25542,
+          "sha256": "b9ef9083212d0a5f59c4b6e55050d4354941d670371b82274332ae873ba80dfc"
+        },
+        "physio": {
+          "bytes": 44026365,
+          "sha256": "96507f9d5c51ad9d5977b80038e0ca006f6ca9cad80a4faa54d31a591044a582"
+        },
+        "rawheader": {
+          "bytes": 13104,
+          "sha256": "bfa1e714eb03f5d4e25fc15b9266345d4f42f231346391de1f9c4adfb864c287"
+        },
+        "rawmarkers": {
+          "bytes": 46075,
+          "sha256": "1c454005c4008415b7e8e033fad9a5433db121d273a2d02725057a08b12bbadd"
+        },
+        "score": {
+          "bytes": 653,
+          "sha256": "127a78af44df4560a415e2f109b0afd070fb069f1ed575a967b42323920a7dfd"
+        },
+        "rest": {
+          "bytes": 261409674,
+          "sha256": "3d188aa50e145000ceedcba201eb3d177489e2b53ff2d9ca86b94a440168bb4d"
+        }
+      }
+    },
+    {
+      "code": "W05",
+      "person": "P05",
+      "group": "primary",
+      "start": 211,
+      "volumes": 573,
+      "excerpt_digests": {
+        "signal": "24be4579f4bbdc247b98b19634ee1aed67af541cdf0b42c41f3e49bbe2126ff3",
+        "physio": "aedafb61dc063468aedcd63e0ac9743f87253d0eda4293b75d55bdd6981b145a"
+      },
+      "control": "R05",
+      "control_key_hash": "4820b0e0841fe363aad1d368e14c3a7eec6750ef980ee96b2f03f22133cd1988",
+      "run_key_hash": "eada79e9c178f28fd250a0cc264ce70faf21faff667dd997d32294d0096e8b2c",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "43b0e1a602349df9e919cc2bc2f903304906145a643e2770dff70c206723dbeb"
+        },
+        "markers": {
+          "bytes": 275548,
+          "sha256": "c999a69d388fed2f23527b446cc492c4ad389463e637b4f560a9a383acb5e908"
+        },
+        "signal": {
+          "bytes": 117956800,
+          "sha256": "35e22d55cd251bae038325a45f0b2c9971b0d98fee981a91abbcf6eb0b60cf55"
+        },
+        "motion": {
+          "bytes": 30942,
+          "sha256": "faf7186596884f7b1fc2bdd4adf9f62a59b39e11cb5cc9f6301dca24a16c7dfe"
+        },
+        "physio": {
+          "bytes": 50782093,
+          "sha256": "3b3c32568e4733098b751eb0bbab1d47e447ef22f78141700484319b432dbda8"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "70aa586afba2ff19816da1b06bce2209f3da41144ab00bd2875c43ce93c09432"
+        },
+        "rawmarkers": {
+          "bytes": 54169,
+          "sha256": "37efa114223e5e40fcbcf2db37ee8ca680d33dd07213456d8830f71e679998f0"
+        },
+        "score": {
+          "bytes": 749,
+          "sha256": "843a187333e685a36f409feafc1ca92b42378aff5e83b8729a9f59a844e95a2c"
+        },
+        "rest": {
+          "bytes": 261574209,
+          "sha256": "d08fc00e55481c39864a30012322f9b48347bd239dafb8a83595d1c4bb24fd43"
+        }
+      }
+    },
+    {
+      "code": "W06",
+      "person": "P06",
+      "group": "primary",
+      "start": 47,
+      "volumes": 285,
+      "excerpt_digests": {
+        "signal": "c509a8ef17085bc5042dd985a52268a7a3a69dcdb71c968c7dc236543ade18a8",
+        "physio": "e283c83ad57f2c53cc276aa279bec1f3b019831d4754571d1484c637c9438731"
+      },
+      "control": "R06",
+      "control_key_hash": "7670c105165ab88314dd2785b247eec06b2dc822378e15d316517c88a491eab2",
+      "run_key_hash": "499dd709c9bd1b65cdc6bac33e4cb535707389809a1252e2429819a5ae9ab2db",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "eb81cb9baeeac9045f4c7f413e80f9f05c7af4f9c09f3a878b2a228ec17e7922"
+        },
+        "markers": {
+          "bytes": 131320,
+          "sha256": "8f277a1ab86f993f279bbe709d4b0d704463f9c39cc06f35fc314c290edf77ef"
+        },
+        "signal": {
+          "bytes": 65855400,
+          "sha256": "6b0a3d22756ce4ef906a87d1226661326f478aa57de6a180da6fcb24e8cb0a7f"
+        },
+        "motion": {
+          "bytes": 15390,
+          "sha256": "7537337c793f7e677dbe2729974c85df6e431089593f9142f8854b12e2c75375"
+        },
+        "physio": {
+          "bytes": 28323937,
+          "sha256": "89df5f53e2fc97c9ead3acaa71daa41e5de2227105ae6f44ecf55e518758e88e"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "c8cca149529d926e21c6e51747691ce88a6248d78bb0a52eea61776f2bfdf80d"
+        },
+        "rawmarkers": {
+          "bytes": 29006,
+          "sha256": "a2b6481b3a0c6c2f94ccf0e56a0afce984ffea84e80a0fd8d97958938279f1c8"
+        },
+        "score": {
+          "bytes": 425,
+          "sha256": "3e557340b5f727f481501d056dfa2d22cb294cb65f2e4c7796d0fb58ff26840d"
+        },
+        "rest": {
+          "bytes": 261660343,
+          "sha256": "024f0845aa70e6d417e230071d736ea477cdac3ef1f9862f45ce951eecc084c7"
+        }
+      }
+    },
+    {
+      "code": "W07",
+      "person": "P07",
+      "group": "primary",
+      "start": 130,
+      "volumes": 417,
+      "excerpt_digests": {
+        "signal": "617a86ce55e1b995cd583a71e49255fdab2d6bbbe508419fe4404fb470b4b31b",
+        "physio": "d70d996fba80f3c28957c6bb0d610eacb5c854e00022b968bb59cc5896fe476a"
+      },
+      "control": "R07",
+      "control_key_hash": "fa42603d9d16cb833ea2156e33334fcf52cfa6086a56fea615b74c0719a8b04f",
+      "run_key_hash": "6932d1d5a66e34c163dad2ea564629af5c356d89fc1aade89064122713a739a1",
+      "files": {
+        "header": {
+          "bytes": 3910,
+          "sha256": "a6c764c6a616dac752522eed0ee13325d8895d206c3f3384a1b12310b6c1144d"
+        },
+        "markers": {
+          "bytes": 198607,
+          "sha256": "b60e0c365b3e16d31879cb72dbcea9609a67bed6303526be81aa4d91de7887f8"
+        },
+        "signal": {
+          "bytes": 89349000,
+          "sha256": "01e4cb2933d161e5fecbe35bc95e54a74d507f92545f10bad51715ed9f7e4986"
+        },
+        "motion": {
+          "bytes": 22518,
+          "sha256": "16ebd1b0ac40d971b31d834f8937cecb9d04ddbfc92883d5061179059675961a"
+        },
+        "physio": {
+          "bytes": 38457305,
+          "sha256": "f6bbf35ca49f119f56054a2bf1732b88aeb695ee1f7a393a132795083148010c"
+        },
+        "rawheader": {
+          "bytes": 13104,
+          "sha256": "0e560171aba609d27a3c8d37842f4b11e176f322c4680ba140593c2d0eae2542"
+        },
+        "rawmarkers": {
+          "bytes": 40303,
+          "sha256": "d6e4dec55d15f1bb9d73408bef65bc8c6eec19d0c6050dcea9a83c82fecf26ac"
+        },
+        "score": {
+          "bytes": 569,
+          "sha256": "82c6bc260eeb99b13a1552fe9c2f03257ecbf26f2863f68dab8bde1b20d8cc43"
+        },
+        "rest": {
+          "bytes": 261598880,
+          "sha256": "2d65c48889a318190deb2f2e8665a62c9f422026da8eb003f4140a4cf58c4d58"
+        }
+      }
+    },
+    {
+      "code": "W08",
+      "person": "P08",
+      "group": "primary",
+      "start": 145,
+      "volumes": 442,
+      "excerpt_digests": {
+        "signal": "023dbfeb1bd688f1877942a10da5dbffa37c25349bcf3a23a76820701754d85d",
+        "physio": "03d839d7fdfd1cfab660674de8714ed81b5d67bfbc46232ab67c15a4ed812078"
+      },
+      "control": "R08",
+      "control_key_hash": "b52065e5a86fa7956c0e85f93f3d0658a7558c09526aea09a2f0994edd1d7682",
+      "run_key_hash": "ed1d7d1a494a74205da61e8dbbf23ffd5994359699d0400171f14e29c11183fa",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "a46bd8596e204ea4e7543de5e6787ef56138d20f4b4f8b260448762eba9400fb"
+        },
+        "markers": {
+          "bytes": 202571,
+          "sha256": "9cb3c734d1935a7daa6e13ecdc359f6c9c9f8ddf4fbfe63aabd9d71f09dd6a47"
+        },
+        "signal": {
+          "bytes": 91312000,
+          "sha256": "6ba8b686d8e42fb2c09456b7e8fbdc6fba5bce783a5037529b95753d89ea687d"
+        },
+        "motion": {
+          "bytes": 23868,
+          "sha256": "2ad791e9691e273108dc0ec32894610e8fe5000306131a98ea6287a315b35dae"
+        },
+        "physio": {
+          "bytes": 39305565,
+          "sha256": "2cba5455ee27df9a36b048ad510cad05d871c42870f852210e866004fdf13c1d"
+        },
+        "rawheader": {
+          "bytes": 13084,
+          "sha256": "0121aabceff9378ab5dff671b6e31d53950ade6d62afe5043521a3dbab678304"
+        },
+        "rawmarkers": {
+          "bytes": 41722,
+          "sha256": "b42bc3302831806babf93d7f60a1ac5db2601fddfa666b02045ae5714fb9bb36"
+        },
+        "score": {
+          "bytes": 581,
+          "sha256": "f936a191c9edaf12666351ca22ae1bc970dc8244f810d6d338d45f247574ab37"
+        },
+        "rest": {
+          "bytes": 261714432,
+          "sha256": "4f3a2df270a5b9e633615295feaaadff7b9bbf323c76e1a3a7638dfd392e72ac"
+        }
+      }
+    },
+    {
+      "code": "W09",
+      "person": "P09",
+      "group": "primary",
+      "start": 184,
+      "volumes": 489,
+      "excerpt_digests": {
+        "signal": "fc292bb7f8e8e3f9fad3d8ba764db700761652a18bfdb94746fdcf4524481e0e",
+        "physio": "b2c176590c6bdce2853d7988c3e434af32715040803acdf65e2d01f967e3d728"
+      },
+      "control": "R09",
+      "control_key_hash": "9b141b0c068855d5aa17772b8800a2789579666ae455ec8187f37a60aa346e7c",
+      "run_key_hash": "691991f420f518042aede40e408c392583c39e3367e9b6a5d6a6400377d25118",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "2ce1db0be51b10e8a30bb4b66c6ec3757b52443554a05605b2202db262f19dbc"
+        },
+        "markers": {
+          "bytes": 233762,
+          "sha256": "3976afd680a02fdb41b2664302eb4aeeea1188d7913575c5c89e29bb16b7dd0b"
+        },
+        "signal": {
+          "bytes": 106722200,
+          "sha256": "44f50aac3ad297820725e07707c70b8f92683b87bf70d6e3aa25699a0978a90e"
+        },
+        "motion": {
+          "bytes": 26406,
+          "sha256": "977b7b3827dba3e7279c536a6cfb149604b3e0bcf3a6863c1e5e50c70cd30ae6"
+        },
+        "physio": {
+          "bytes": 45991853,
+          "sha256": "faeb2d9d4ae07efef26a3224e36a7060045ac8958191415098f74d1d2d320613"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "7f9a8e2be315ba1e51352a683dca194ba5016429a126b75983f0e6685e1a6040"
+        },
+        "rawmarkers": {
+          "bytes": 47993,
+          "sha256": "827570942593757dd73cee7249bf32b78e925247958af0f636584d9c77eb1f48"
+        },
+        "score": {
+          "bytes": 677,
+          "sha256": "0f4ac4b25aa7df7bfdaca6209e6c7744cc0681e8274e3ced263bc3c018c3d3aa"
+        },
+        "rest": {
+          "bytes": 261577721,
+          "sha256": "10d9c5877e7d88181d44d81505ec1b86089ca2a38acebab4ca392fea18a1cacb"
+        }
+      }
+    },
+    {
+      "code": "W10",
+      "person": "P10",
+      "group": "primary",
+      "start": 752,
+      "volumes": 1318,
+      "excerpt_digests": {
+        "signal": "580e55fdefc41709953d7a05b4cd9e3052422dc57dd23e392fc023de4d722661",
+        "physio": "955ea31a100dd9c260782b458bc48a86522a904edfa8f567abc97059aca3bdfa"
+      },
+      "control": "R10",
+      "control_key_hash": "c5f20c59f8517a7787b3228c92a4be4834ab429a7f37d295c708698532c09b52",
+      "run_key_hash": "cf90d7e138fc8649ca71860623e43e970e66eec6fab72ffa48faa214ba5a174a",
+      "files": {
+        "header": {
+          "bytes": 3935,
+          "sha256": "eed4fc219cf37f386ebf10126444657006e0002c1c4feb2250c48b6adab4023f"
+        },
+        "markers": {
+          "bytes": 607146,
+          "sha256": "3b773b3bee308e0d336f725a90f71484fc0be73ba106e280f607e271612bd66b"
+        },
+        "signal": {
+          "bytes": 266050200,
+          "sha256": "e0afe7f8605ba9dffd9b399ba17d4bfef9159f95a0d5d569a1001966acdce5ba"
+        },
+        "motion": {
+          "bytes": 71172,
+          "sha256": "6b4cf7f10fff471cd1f7ce04962b0e3126ed1ae26c94aafcb97c9bf9fc708543"
+        },
+        "physio": {
+          "bytes": 114605771,
+          "sha256": "1c1f5d5464cf55af4e405fb93786df463bcc718066d4b24742fdce3274099fdb"
+        },
+        "rawheader": {
+          "bytes": 13085,
+          "sha256": "81a25a77675bedfa1cc624ec9cce5fb51dcf7ef51621a3ea0f9ec7bf5a2ab865"
+        },
+        "rawmarkers": {
+          "bytes": 125679,
+          "sha256": "e2e4065713d0d8cd320e57cef3acb0823f2d08556a0dc14b34b0d8f514f38790"
+        },
+        "score": {
+          "bytes": 1661,
+          "sha256": "d31895c4df45383fde83417c3ad8b1225ede7f1d2c3efcf9f45920ad25395a64"
+        },
+        "rest": {
+          "bytes": 261597674,
+          "sha256": "71f148e810b3f3344fa704454ff080d7631997764bdddd9b2e9e919af3b223c6"
+        }
+      }
+    },
+    {
+      "code": "W11",
+      "person": "P11",
+      "group": "primary",
+      "start": 62,
+      "volumes": 319,
+      "excerpt_digests": {
+        "signal": "26d40a9aeb1c751472158021249c3df504b8bf15d36ed65f9e6629c32ca86ce1",
+        "physio": "51cacc020ee65ea9cd193a07a09d63107e612aa94c0be8c3851bf6f88da31e13"
+      },
+      "control": "R11",
+      "control_key_hash": "d6516d0a04e3a9bd3d005185d30a4852e2fb1fcbed8da467a7dd1d9e5d9ebd0d",
+      "run_key_hash": "20d9cedb6a8bdbf627502368f63e5b0d8d55cc8765e8b734a849ea86d360ed98",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "22fce1e5dfa7a883bd53e37e6266dbfa18a50e480b5959b7f651cb1d71c2c819"
+        },
+        "markers": {
+          "bytes": 171476,
+          "sha256": "bf57e88a8b3b015035996903f8ad84fcb277e91c4b37dd619c969ed2964087c8"
+        },
+        "signal": {
+          "bytes": 69594200,
+          "sha256": "d5df752b859a9191f841b6870ec3d8ad483d5d4cd9325d4a52ba4a7ef51c582f"
+        },
+        "motion": {
+          "bytes": 17226,
+          "sha256": "839783fb092cd724e3d6dd1e7ec146340b01efd65922fa5e2cdec94f81fad46e"
+        },
+        "physio": {
+          "bytes": 30441439,
+          "sha256": "33f61eabef63c23f6792f75feeb84d9114a506a49cebd92cbaf104057ebd80e6"
+        },
+        "rawheader": {
+          "bytes": 13084,
+          "sha256": "e2f9425a3a2d456c356cf3959d979da5781efc51760534643aab578a41f4d5e4"
+        },
+        "rawmarkers": {
+          "bytes": 31203,
+          "sha256": "0806630bc8eb1aef14319a13be438360ba4ae9cea7c35e1fe87249ba04245b92"
+        },
+        "score": {
+          "bytes": 449,
+          "sha256": "bbdff59a2072e312dbf203e962cb76fb075fc5215892e027c84d9b82cfbfd953"
+        },
+        "rest": {
+          "bytes": 261686926,
+          "sha256": "b12f59d5c18d55f958379d0b53118611d59684b256bb5a4b8ce3dacfe9a1fd3a"
+        }
+      }
+    },
+    {
+      "code": "W12",
+      "person": "P12",
+      "group": "primary",
+      "start": 128,
+      "volumes": 1371,
+      "excerpt_digests": {
+        "signal": "a555814be27da904404478eea73aefc9c9f020ea449daf1fc5a770ab5821ac82",
+        "physio": "d42adc72a95c0785b9582f78f6657b3e7b0f2f72b23666a5388e3ca98c260bc9"
+      },
+      "control": "R12",
+      "control_key_hash": "415740b7b3e2564a0b855c2d606be001c2ac6b8a0194ec8d0299857d1231f48b",
+      "run_key_hash": "ef749e155c4c3064ac8ae5811b17cf08ec1d43adea21c1e2fb7a6094254a9964",
+      "files": {
+        "header": {
+          "bytes": 3935,
+          "sha256": "611a0c72043168ef30a54ffae6f961cb6a8d3cd6ed8abfb23b71086c7b2e2000"
+        },
+        "markers": {
+          "bytes": 687975,
+          "sha256": "72adc94e7955f96ecac6e07c4beab39fd308d567f62bc3bba05d5049893a1b2c"
+        },
+        "signal": {
+          "bytes": 275449200,
+          "sha256": "1465d202cb9c1abd000efe164a8a58c3132a42b699d0201ab7fe447dcbd23564"
+        },
+        "motion": {
+          "bytes": 74034,
+          "sha256": "800b93edcf981468f9014249ff66ddaf741bac8acb5af950b753314029945654"
+        },
+        "physio": {
+          "bytes": 118627775,
+          "sha256": "3922b06f66aae74c00885913f688b3e356d5dc5874bca56ca8a8cc4650f6c559"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "a04cace851ecbffdae0632cec796ddc7662c7e46ba0bb0737d327f4cad7b7417"
+        },
+        "rawmarkers": {
+          "bytes": 130446,
+          "sha256": "44168b4d6c1e5f4db8a0b097e08226bb38be96a71705557eff2c7c2b72c20167"
+        },
+        "score": {
+          "bytes": 1721,
+          "sha256": "04fa003a0b1151a33073e464a10460e8f78f6c68b5ca1ebd26f4c91d42e15d75"
+        },
+        "rest": {
+          "bytes": 261620891,
+          "sha256": "6fac6071cdfe968bb8931a06d65b3ca64c5904e564998cc9e9938a8ceb198e87"
+        }
+      }
+    },
+    {
+      "code": "W13",
+      "person": "P01",
+      "group": "repeat",
+      "start": 122,
+      "volumes": 422,
+      "excerpt_digests": {
+        "signal": "310f7f7ca49eb411340f74387c1432f89d3a4d711f6bf8a631bd7e73edf3f33d",
+        "physio": "7d6a27973283924c0bbd0d7e7da5abc6cb8edb8ebc7cd5cab4e88c061e5afab4"
+      },
+      "run_key_hash": "d4ea4d0d7cc27770653ee8c60beea7cea0a7a99de87ebd6d6d275171f48c6b50",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "3ac6d1b675d607efe644cd27cdbfac82da045c091444a5b7915d6fadd2f766bd"
+        },
+        "markers": {
+          "bytes": 182755,
+          "sha256": "b076d18c559fe6f9cfbe3488f5be627b71e287b72afafd5ab52362a6287445fd"
+        },
+        "signal": {
+          "bytes": 88548200,
+          "sha256": "4b1b5df54c5dbfc266d68aa56339785c12a8ebf95e7de570bec9c3efaf6b75c5"
+        },
+        "motion": {
+          "bytes": 22788,
+          "sha256": "4fac60d0c0b59872ccd00ec983b020e5ed6a0ee1aa65136de972904e0a9c1bec"
+        },
+        "physio": {
+          "bytes": 38185985,
+          "sha256": "864b2762d12c5c9f311d0abbb309ee3f1adb233bd21a0c8009ddc7b490b5c447"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "dd03757341437e225786246370786838e7e127d7c21cb4681b4f93e8f2f0fe8d"
+        },
+        "rawmarkers": {
+          "bytes": 40225,
+          "sha256": "ca08d10f13a277fdb56591d330f92945a041345e9b4525787959635419492e2e"
+        },
+        "score": {
+          "bytes": 569,
+          "sha256": "b575fdbe0f66190c4d8500b8cc0c404ee0daae9eac3ab4673ad5fa84ed056ba2"
+        }
+      }
+    },
+    {
+      "code": "W14",
+      "person": "P02",
+      "group": "repeat",
+      "start": 328,
+      "volumes": 669,
+      "excerpt_digests": {
+        "signal": "97cc8ddfc5f1bfd740d442ea2cc55c4b98148a333c04a1c6ee55a26d57ba90bc",
+        "physio": "b5bb05d09afcaba52e68cd766347adbeaddef470a34dfa978781e775956936fc"
+      },
+      "run_key_hash": "b4ce5c58463180d18abd3630d6165d571a0eb5b7198397fdf120637daa8863c7",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "16f479ef72a5bea1d97e7eabda71abbae96034d779e6eec4968a9234f9bb87c6"
+        },
+        "markers": {
+          "bytes": 308736,
+          "sha256": "36831dbb6100e49b42b0021b85a6f672f4437b664dad220b89cb049418ccb444"
+        },
+        "signal": {
+          "bytes": 139724000,
+          "sha256": "ac133a21385ea33787659788c5d49493fcf9535182b9cec5c975abfd18ffae18"
+        },
+        "motion": {
+          "bytes": 36126,
+          "sha256": "ced1d066b07f0c93be7e1bd7b18e8489508775847ff02c8dc2c3ea1552c2aacb"
+        },
+        "physio": {
+          "bytes": 59685337,
+          "sha256": "f9a36eb4d601d39980e47e16fa7867428480bfc9f422c16631ba64bad623ba15"
+        },
+        "rawheader": {
+          "bytes": 13104,
+          "sha256": "eb701add0632eb3cfcf2e30b697dcba497acfb1a47542cbccc5779cb7b3e3480"
+        },
+        "rawmarkers": {
+          "bytes": 64121,
+          "sha256": "1a7e8f3d0e1732eb7ec4b3f71abfaab680b3fdd3509723d2c658cf4ee34475f2"
+        },
+        "score": {
+          "bytes": 881,
+          "sha256": "1ac014f0487577b0875f80ad7a552473b802571ae33ef71cac16ccda65da7cd0"
+        }
+      }
+    },
+    {
+      "code": "W15",
+      "person": "P03",
+      "group": "repeat",
+      "start": 179,
+      "volumes": 499,
+      "excerpt_digests": {
+        "signal": "2d5c12a44ae6175d9f12798cf0f650b9ee4186d287ebdf7def01bbb92cd0a5ce",
+        "physio": "64934927d97a76eff09af8068a7030dbf773a50218b7f4b98daefb0eee3edc7a"
+      },
+      "run_key_hash": "c062ee69e50c964d74d9833c2f51585776606f7dc04c20a27b00e40cdd8fd737",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "44ee4c5c9cac3cc68170e480fd98c4318bcd454a88b246dd37a86ad4ac392b28"
+        },
+        "markers": {
+          "bytes": 271764,
+          "sha256": "b72f7f835f892c7119e4bc0473eea377b5b10b444c9036e4a92a7e18525a8795"
+        },
+        "signal": {
+          "bytes": 105502800,
+          "sha256": "ed0bdd6f637fd400a7b197ced397b853799da9e6c81f18738957680f4e58f254"
+        },
+        "motion": {
+          "bytes": 26946,
+          "sha256": "3ec455ea036c126e1aeffebece4c2b062fe235792d9fe2ec4d369f7c1438941c"
+        },
+        "physio": {
+          "bytes": 44824981,
+          "sha256": "1c1bc5aacbb67c924f57aa05bb28958762f9a3d593cb5185cc6025ecf331a1de"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "946d6a9aa7bd3171b2fc7c558528bb2e55b92fbaace76cc6cdcb4e8a21940ed9"
+        },
+        "rawmarkers": {
+          "bytes": 47929,
+          "sha256": "95ca8661c1bc48401a7eeb8f3c003692102d70a4643f43106bcc350a1a8773c8"
+        },
+        "score": {
+          "bytes": 677,
+          "sha256": "9a77d6584d655c562e02ce627ab6f3a8298c63fffc75917a429938ef0e58fc78"
+        }
+      }
+    },
+    {
+      "code": "W16",
+      "person": "P04",
+      "group": "repeat",
+      "start": 538,
+      "volumes": 846,
+      "excerpt_digests": {
+        "signal": "7228d9b8df80cec04d08cb6c07a36cd85ef9a9d1f270d86b111f38459d6cb054",
+        "physio": "e8162e9f53754f8ef6614128a41ce702a3eaa4f082016316d90ee18e56c730cc"
+      },
+      "run_key_hash": "569d403251d59672531129ea0f824c76bdedff057f0c172413337ba8e01c0752",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "a0471cc8a7780fb6d5aa6c25a88745c1c6d37d457d1c95421825c25cd9a0c927"
+        },
+        "markers": {
+          "bytes": 423553,
+          "sha256": "4d4962593806316a58002067b9c9a9fad56124a056c86dba5851ffc46b7b4fc8"
+        },
+        "signal": {
+          "bytes": 177026200,
+          "sha256": "eef14bd43ec93d3ccf29edbe8dc72e1f081ba79b62ff0bde6a6ec662ebe4c2b3"
+        },
+        "motion": {
+          "bytes": 45684,
+          "sha256": "50ec732da21bac3b0260b4b63eb1b7a40381b533185c21ece863cfd0957757fb"
+        },
+        "physio": {
+          "bytes": 76281553,
+          "sha256": "c4c8aa27037999cb0d627bdcc09fa5e84f9f594d52273b892a4e06698482ab49"
+        },
+        "rawheader": {
+          "bytes": 13104,
+          "sha256": "5073bc7cd928e85e71af83a39d35f124c0b897ee9599dcb303aa84b645589f1b"
+        },
+        "rawmarkers": {
+          "bytes": 81789,
+          "sha256": "d0b6c6b493f6afff3450f7d2e44a026b0a2e842b917a30bf09d45b585be7933c"
+        },
+        "score": {
+          "bytes": 1109,
+          "sha256": "1a4944bcbecb65f1825da2b15991fc3fa5c22678600dd71a9b02109884a2a2a6"
+        }
+      }
+    },
+    {
+      "code": "W17",
+      "person": "P05",
+      "group": "repeat",
+      "start": 102,
+      "volumes": 352,
+      "excerpt_digests": {
+        "signal": "600ae8907ac0df537f9058e8ad4a733ca972ab8b41d7202c7e28d15d7b6b19b5",
+        "physio": "e7a35ed2b88bf4732a9c867968fab5ac5198245ce2e94804963a72499fb9197d"
+      },
+      "run_key_hash": "77e17ef306845c39e0b2086c20a0545f96713cee14c34ec80e1b01df784db74d",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "3281c607deacab1aecddc2c7210c66029981060ebcebe3ee565771dbc1895856"
+        },
+        "markers": {
+          "bytes": 172456,
+          "sha256": "d8350ce01aed0cd09f4a762ed135d9fd75c0a7c9e0cd9bdac7875c0e3a97f8b6"
+        },
+        "signal": {
+          "bytes": 80345200,
+          "sha256": "83be4d84e09aec22b01ec641832313576bb0fde66944e1b553b824e480a75569"
+        },
+        "motion": {
+          "bytes": 19008,
+          "sha256": "6e5d96ac1f7543f1385ff3fd0f4bdc3979945eae05e2521d35c97f6ffb2da9ba"
+        },
+        "physio": {
+          "bytes": 33589197,
+          "sha256": "3825456987fc50d5462c11ccedb55b36185c3e34142136a19bbd7f3fdd1938f0"
+        },
+        "rawheader": {
+          "bytes": 12965,
+          "sha256": "39b711f4d7c5b65868a00da65ccd876133378878276b6670a45763ee485a66ae"
+        },
+        "rawmarkers": {
+          "bytes": 35444,
+          "sha256": "b2e16e0d28bdd6bd9a4e7f1116627107d9cde8f2b26912e66c8ad304533f490d"
+        },
+        "score": {
+          "bytes": 521,
+          "sha256": "5f5667295f451b2d939fabfb3f0369189f9830110036511c4ee27a26f311a455"
+        }
+      }
+    },
+    {
+      "code": "W18",
+      "person": "P06",
+      "group": "repeat",
+      "start": 138,
+      "volumes": 392,
+      "excerpt_digests": {
+        "signal": "aa03cea33df028aa9d792bdcd0b7720c54706ecc0834ace1cea5632d0c9848bf",
+        "physio": "7a51e80930d2d35ca413a514ccb4d8f143edd99112d913c0526e41448763ee02"
+      },
+      "run_key_hash": "a46544107ecc18e295155bbffd9662ff85639ed42dbc1416dede7713209c9c32",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "ccec933cbbb62695899bf295d70e6b3a4af5ed5e34712cef1c8c3de0ca948ff4"
+        },
+        "markers": {
+          "bytes": 165104,
+          "sha256": "e5fdd6ef9eeeb512eefda4b4e618d1724eb01412f061dcb02d25bff54176eea4"
+        },
+        "signal": {
+          "bytes": 86840000,
+          "sha256": "eb8f97374455ab8027becd39066be5423171b134feba072427079a9f03e11a83"
+        },
+        "motion": {
+          "bytes": 21168,
+          "sha256": "aa66b4c215df53fac78842d9e13c6a1b8626b79c47e31d9749f920d86ae9b90f"
+        },
+        "physio": {
+          "bytes": 37835845,
+          "sha256": "02623f7c54e9878a9b930443b0681de0062cf95beacaaefc630e6f6681dca887"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "88f619598a6f2aa67a60551a0023584c21e5619fed4e7c5cd6c9618077e78d50"
+        },
+        "rawmarkers": {
+          "bytes": 38717,
+          "sha256": "58cddaecf6b2ad0cc0d4a5164ab64ffe9d7942ba698bbec36df4fa9a819c5cdf"
+        },
+        "score": {
+          "bytes": 557,
+          "sha256": "64789eb506c9b2fbd6306f09c5f742fa95d214d62bfc576f3c0e05606c68e787"
+        }
+      }
+    },
+    {
+      "code": "W19",
+      "person": "P07",
+      "group": "repeat",
+      "start": 433,
+      "volumes": 677,
+      "excerpt_digests": {
+        "signal": "eb5d0c839a321ec3375da152c72aa773bd9bbdf413fa9813c53b0fc8cc7043c8",
+        "physio": "2f14e3b7d04bea582203720942f9279ce39faadc9d20e319dd8b585f7f8c58eb"
+      },
+      "run_key_hash": "3246e618a09a5becc3b6c01916828a76d840a75c1094710b6b548930fb8d3bac",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "6e31bf06ffdc2f5f0d68b2b64c42859e6232910826d3811bb0d929cf57aa18a7"
+        },
+        "markers": {
+          "bytes": 322586,
+          "sha256": "c5f479e0e4715a7fd0575467f6f04d17f366958b704f83b584bdf3d39b32f1b3"
+        },
+        "signal": {
+          "bytes": 143018200,
+          "sha256": "36a86c14420b6408ae9e76c4858f70d08fa800022e64714802b283b63f0bad69"
+        },
+        "motion": {
+          "bytes": 36558,
+          "sha256": "0000f0b001c70e46d400e4ace51d957bb8c53607f97503ae36fbf56dea397129"
+        },
+        "physio": {
+          "bytes": 61190869,
+          "sha256": "3ecee2c96cdef2ebe6e2565575445e79853628ea26f86908042dd77b48b9d513"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "223087bf4f414ee341e378101ecc63fb8459c4bef8674ec1d64d69b91006e24a"
+        },
+        "rawmarkers": {
+          "bytes": 65422,
+          "sha256": "45a6c6847846c85bb1e9051e1e51f70e7400e654b6d1f047018477cdc55f81d9"
+        },
+        "score": {
+          "bytes": 905,
+          "sha256": "750440f5bddbe683b5df98595f1d5cd7943563edbc2c419d744b8f896d9271ac"
+        }
+      }
+    },
+    {
+      "code": "W20",
+      "person": "P08",
+      "group": "repeat",
+      "start": 84,
+      "volumes": 358,
+      "excerpt_digests": {
+        "signal": "e941f466bbd8709e1a8b37748186f566eea7a94f9460d3dc7409504e411c3292",
+        "physio": "3a995a39d90adcb4ccf65dd80f5dc3bd2e77cb3b060e243213862c8a9e364a55"
+      },
+      "run_key_hash": "dfcf14b717422525c89b997da1d136cf56dd25b81c7101aae8c8de13d24813be",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "9851ffa8868c3cf8238be672d7a12ca9a2134d71a9c0c0ebbe348a1f0496dc40"
+        },
+        "markers": {
+          "bytes": 166378,
+          "sha256": "febe302bc8235d2a67a390a7081f17dd1cd8df2d462cf35e77c20e3b53aa504c"
+        },
+        "signal": {
+          "bytes": 81083600,
+          "sha256": "c55893adb60ed87dbac7eead99935901bc51ce57fba62421488ec97315dce284"
+        },
+        "motion": {
+          "bytes": 19332,
+          "sha256": "43aedb0d768e5911f7e8c2af8c581a7839aa6fffdbc5d6dd2ff9d8246ab8d0b9"
+        },
+        "physio": {
+          "bytes": 67812505,
+          "sha256": "8be40afa71086b67c5b5fb671b261176f4f0d74ce566a9ab4b0e45e53b80b683"
+        },
+        "rawheader": {
+          "bytes": 13085,
+          "sha256": "c4e4b053f828394bb303d61b94774fb7eda53413e6a9392f68d195c1f454cffc"
+        },
+        "rawmarkers": {
+          "bytes": 35830,
+          "sha256": "ff56a3a4b7427c8db7b0e03a57520b611ea68684937fbf92b5ad4714809e679b"
+        },
+        "score": {
+          "bytes": 521,
+          "sha256": "82a01a2178e854faf83d2c4fad81875468215df1ef394df4e78bb12f9bdadcde"
+        }
+      }
+    },
+    {
+      "code": "W21",
+      "person": "P09",
+      "group": "repeat",
+      "start": 434,
+      "volumes": 730,
+      "excerpt_digests": {
+        "signal": "06a0a54c6e212a67fc851f2dbf13cbb105a14a48314332cc36da0a1c46b46ac0",
+        "physio": "ddbb8b0be0ad9a845b1fab78e5cd4029c794ec3077db767a30b6d704074e8f45"
+      },
+      "run_key_hash": "33e58276d9cc445f22f2bf42afbc12eab9d6fd46a10f1483b29c90eae343aceb",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "adaa208663282dd1e2be0e1b26743973967b1374193cbfa1102e7bd0255c8d13"
+        },
+        "markers": {
+          "bytes": 351134,
+          "sha256": "29f4121c07ef19d11e701f1067d57be9ba0bf64132371cd9dadc7ae1d43c0ac8"
+        },
+        "signal": {
+          "bytes": 154629800,
+          "sha256": "8a55290b04c63446f7debf5eac078a974529067000a1a97c9cb072fa5f240f11"
+        },
+        "motion": {
+          "bytes": 39420,
+          "sha256": "3b2d937adbc1723521322cae2bdfbb1d714cdbbb15f736c9121ab04a73c9dd70"
+        },
+        "physio": {
+          "bytes": 66697013,
+          "sha256": "f793d30a183795f516fac4c759d73498d5c4b83622ae470877753e2f2efec6a8"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "85d72a7f236625b53b0c1cd50628055366461e6fecb568572a91da575d55704b"
+        },
+        "rawmarkers": {
+          "bytes": 70847,
+          "sha256": "199112b9b3ea9aa439f4acfc9cfc10817299a01b1d2b5eb489d55ad794c06409"
+        },
+        "score": {
+          "bytes": 977,
+          "sha256": "7eb428d036272530135940a1a9ee0c248565c5030d32cd2c98c06bd2ac126dc7"
+        }
+      }
+    },
+    {
+      "code": "W22",
+      "person": "P10",
+      "group": "repeat",
+      "start": 72,
+      "volumes": 337,
+      "excerpt_digests": {
+        "signal": "3e0b5671c6895efb45207b90286c9bd11c2483ac3af7bdd4e661ea81886f8003",
+        "physio": "651ce0ba554c77c82694c4aa3b6880cc41c5c7391eb08b5055ddf917819cafa5"
+      },
+      "run_key_hash": "bea6883e8f524ea2d487eeac1ae739feca36caf5719cf0c4a9e9de14c40eb84c",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "0c859abaa7d7c908bf84c6231100ec930ca41f39b7d27bbf7664f408b42eb03e"
+        },
+        "markers": {
+          "bytes": 188706,
+          "sha256": "42b82490e006874fe960242233b6ef7629a97966430819c81fedacb4011446d9"
+        },
+        "signal": {
+          "bytes": 72971600,
+          "sha256": "49c2f6d535eaf897726f7468ac9990d573bc58d5fa2f3e6e3d4205ab163a1866"
+        },
+        "motion": {
+          "bytes": 18198,
+          "sha256": "4c78a119f2d22e14777b9b83937b12970d37572478707495ee10051c11b9d2a8"
+        },
+        "physio": {
+          "bytes": 31380811,
+          "sha256": "63c6d032c8a84491c921ec1a01975694ee99351f802460a8a6683ee907eb093a"
+        },
+        "rawheader": {
+          "bytes": 13102,
+          "sha256": "f90c57c4bba7ddd7af4be813dec0bbefa7fe8bac426e723eb5b5dd2fc2ed5542"
+        },
+        "rawmarkers": {
+          "bytes": 32799,
+          "sha256": "698afdbadddde74f83ba25ab29d40cd607bbc50635a8709f561e0ac33ec0d89c"
+        },
+        "score": {
+          "bytes": 473,
+          "sha256": "bf1a58979cb2d687b65a83ae3e61eaf02f4324834c7a3094729c19d5c3665c5c"
+        }
+      }
+    },
+    {
+      "code": "W23",
+      "person": "P12",
+      "group": "repeat",
+      "start": 219,
+      "volumes": 559,
+      "excerpt_digests": {
+        "signal": "4a19f91c5e8c93903e00fe6c8254a81096173fcc4b67985d5381301c6fe5e4b3",
+        "physio": "680dd5446ab215ee7f9675ebaa6fd1c20173d7cb0839415ebbd191364ea49346"
+      },
+      "run_key_hash": "fbc6cccb0d840b69172dc5a8e1cf905c4ea5c051c09f19c8c68bc47a65bd85cc",
+      "files": {
+        "header": {
+          "bytes": 3934,
+          "sha256": "b816d732a65ffa3295d91cc065728e75c3a9f3f5efa74a69e9938d21639f6b83"
+        },
+        "markers": {
+          "bytes": 310451,
+          "sha256": "794171fddd8893cb482c34b2bc895397b5ffbd7742ee6ff2633d41953f874a00"
+        },
+        "signal": {
+          "bytes": 118271400,
+          "sha256": "12edfe64026bd83d4f137cedce8737c9e53f261f33948bd7600123a558e08e12"
+        },
+        "motion": {
+          "bytes": 30186,
+          "sha256": "8f034c03a305909708d038c34d2ca4cf27163e06300efdf81d99290ef4132775"
+        },
+        "physio": {
+          "bytes": 50849995,
+          "sha256": "c4344f02aae6cbfbd66d9c8ff4156ef88ba7accea10b5b0d2f78622c3321b0f3"
+        },
+        "rawheader": {
+          "bytes": 13085,
+          "sha256": "e4585f3c8c0e986323c1bda20dacb24c92b7ea48c138109f1b2eee18167aee4b"
+        },
+        "rawmarkers": {
+          "bytes": 53832,
+          "sha256": "584f92e953c7e3d899bd6f33345fdd104d21946490de12370c7f7a09e0f4f75f"
+        },
+        "score": {
+          "bytes": 749,
+          "sha256": "e89a65ff29458f890498bea066ceaeb0c26b2c5d481559c9ef66476ad2de8d04"
+        }
+      }
+    },
+    {
+      "code": "W24",
+      "person": "P13",
+      "group": "extension",
+      "start": 74,
+      "volumes": 436,
+      "excerpt_digests": {
+        "signal": "1f513e453fe8da760a263ce9551d537a4e6150336417ea954ff033d066cc004a",
+        "physio": "1829b928baf2c5baace0991d095deae97c01508428ff9091893de614d09e5a0f"
+      },
+      "sleep": "S1a",
+      "run_key_hash": "9d6088cc9764f720ec1e3e4c33f11f88698462043082d8da2d0c05fcde5a3d1a",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "0ca5b2c32b1ded88f761aeccfb35d8f1ecf16c53bf6d9ed8c7feae55f7149d48"
+        },
+        "markers": {
+          "bytes": 239093,
+          "sha256": "48eba66ba07d8a17bf328ed017789a944d73eeaff4a8d4cb116a24f537db8ab9"
+        },
+        "signal": {
+          "bytes": 96649800,
+          "sha256": "6d9bcdbe718db10c8a8287ab6d88dc597613e8a5ee8fa520d82db077f31cafdf"
+        },
+        "motion": {
+          "bytes": 23544,
+          "sha256": "b1236c87c3353c1def636c1f7fdc79b71f5e87e0b382cdfbac1616046d81a70b"
+        },
+        "physio": {
+          "bytes": 41605625,
+          "sha256": "75007774ac68cab2652636418c1e1d9266327d8219fa0402cbf32466f0e31b54"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "6a83855592e9d6a7f36e08963abbd03a24437d59fc3318389981937734162e3e"
+        },
+        "rawmarkers": {
+          "bytes": 43187,
+          "sha256": "c0aa7aa4d9b4cf04b8eb4697af4594cc5b4540d3628009c511ee8a1699a8e71a"
+        },
+        "score": {
+          "bytes": 617,
+          "sha256": "dd640725a7f8db41b32bd0ffb5913d4ada99ab2e81eee91e01b79408a3c62ed4"
+        },
+        "phase": {
+          "bytes": 1140769282,
+          "sha256": "2b1a255d8cd81d11f1e89dd96fed64449d408a6e7128e6fade215fd4fc69aed0"
+        },
+        "magnitude_prefix": {
+          "bytes": 8192,
+          "sha256": "62ba3c934f0a5e2bc10ab8f563cfcce8935bd7aaf8f26aed862339ca54014c27"
+        }
+      }
+    },
+    {
+      "code": "W25",
+      "person": "P13",
+      "group": "extension",
+      "start": 321,
+      "volumes": 567,
+      "excerpt_digests": {
+        "signal": "9158c80cc8ab20e39681a0b57b795423a89ba8edeb6404cd25157930880c997c",
+        "physio": "00101925c04197454ccb094e337a068e82350ed33dda4987eb32d833c87a2ece"
+      },
+      "sleep": "S1b",
+      "run_key_hash": "ed22f88c0e4e8f11a56d24d18258a0c5c1f9b71b8d153765b732b8d571190412",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "ef0f5b48dece8ae819e182f989da740a9af312e74e8e7735d967e5784067d91e"
+        },
+        "markers": {
+          "bytes": 286505,
+          "sha256": "59192bbc4f3ac2907e169460c22f846f028e68b010de7ee1e004d3c775083016"
+        },
+        "signal": {
+          "bytes": 125060000,
+          "sha256": "0737969149dca2696732751a3ef0d923ed3bec77a82933254a1686a265beebd0"
+        },
+        "motion": {
+          "bytes": 30618,
+          "sha256": "d3a6469273d41b8af11dc14cfb68eed7702c6f4b3b5c02380b5952a41929e922"
+        },
+        "physio": {
+          "bytes": 53831657,
+          "sha256": "be6391c055cf48f38bee685beff0009a3533e510fbf2059a2e781c4642ba3416"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "eace5e476d4779e352f8085834408804a48c2a64801201a7261f48d4c3205c29"
+        },
+        "rawmarkers": {
+          "bytes": 56154,
+          "sha256": "456cdccd4f075d235fb434f416d7337e38e697db567f6f8ecfb1865fee5c9a48"
+        },
+        "score": {
+          "bytes": 797,
+          "sha256": "44f68ab69edbe2c06319718ea2698f8ae9800795d0b747a82e18881f781c81d5"
+        },
+        "phase": {
+          "bytes": 1483823865,
+          "sha256": "2493f1201a466a330b323b5be9e691576bbc1260910bb68a0a4ce62786aa2863"
+        },
+        "magnitude_prefix": {
+          "bytes": 8192,
+          "sha256": "0aeca5a7ac1c834b476e03fa5a71e3e1f372144ef1cc0c0b98cbdce2284f1971"
+        }
+      }
+    },
+    {
+      "code": "W26",
+      "person": "P14",
+      "group": "extension",
+      "start": 197,
+      "volumes": 486,
+      "excerpt_digests": {
+        "signal": "4e1b3d7b13cca4cc969aab4b53caf1c7471e6b2d7fe020127e0a11ba2367e57e",
+        "physio": "d55e1bf7d5162758f1cff7aa6e64a65e600c7c44465dcba6872d04adee56ca77"
+      },
+      "sleep": "S2",
+      "run_key_hash": "cbeb58c5ec615e45b135b04974e27ca6036c0f1b584edf99f00b8b148339d61f",
+      "files": {
+        "header": {
+          "bytes": 3929,
+          "sha256": "a85aa8c904b5fd490e6d4a7cf5a03815563548464e7306611f3a01cd90c9b346"
+        },
+        "markers": {
+          "bytes": 271770,
+          "sha256": "8fe08c4c79ff8e69de656ac76b26d1ccbfbde3d4c221bfb372cb9d42966d1da4"
+        },
+        "signal": {
+          "bytes": 107263000,
+          "sha256": "922b99f69966339f114287c60dda63dba5c240ea99692430031f0f5ab5fc5ba9"
+        },
+        "motion": {
+          "bytes": 26244,
+          "sha256": "4eed47ef0fee62462a55681ff5266d67aea0c9542623e907fbce920265e05ca5"
+        },
+        "physio": {
+          "bytes": 49049985,
+          "sha256": "143ff574d308a97cf1a8a3255a4e94e1749a736812da66657221260639eb7c7d"
+        },
+        "rawheader": {
+          "bytes": 13087,
+          "sha256": "84eaa390accdab29b8ba8dd794ac6d1a5988bd170eea4e8c77dd47463249d8c1"
+        },
+        "rawmarkers": {
+          "bytes": 48071,
+          "sha256": "3e455fc99185918d6dabaedfc0f67076db66ba955a69554ba9539bd102c5aef8"
+        },
+        "score": {
+          "bytes": 689,
+          "sha256": "df89acd1754d087a4cf2ed18a9fa33ace58b43c1a5057ec0bce32daee6731bd1"
+        },
+        "phase": {
+          "bytes": 1271837454,
+          "sha256": "7ebd641a897f1959235eaec8fd1833cd2c7df833ceb9a8f50fda8e933bbb83a6"
+        },
+        "magnitude_prefix": {
+          "bytes": 8192,
+          "sha256": "b83211fcf87db2e7b4cd1574dd41d04334c64c13a8a03bb68bc4c4aaffd26b42"
+        }
+      }
+    }
+  ],
+  "templates": [
+    {
+      "url": "https://raw.githubusercontent.com/fieldtrip/fieldtrip/1dc3bf1d56f7641564e4dc2e9427fd2fd3140c80/template/headmodel/standard_bem.mat",
+      "blob": "60d2bccfb8355157187f82cd2a3e39c251bba21f",
+      "sha256": "299454de329124f941688b67d59aee456a6e4118fd83a194c58fec8fcb322b19",
+      "bytes": 7287774
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fieldtrip/fieldtrip/1dc3bf1d56f7641564e4dc2e9427fd2fd3140c80/template/electrode/standard_1005.elc",
+      "blob": "4e695328b358db671ae94329ccaa42f44b80b773",
+      "sha256": "1ee59197946d62de872db2ac7f2243a596662c231427366f6dc5d84ed237f853",
+      "bytes": 10478
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fieldtrip/fieldtrip/1dc3bf1d56f7641564e4dc2e9427fd2fd3140c80/template/sourcemodel/cortex_20484.surf.gii",
+      "blob": "a71d31ab7376ad3f7249ea74e24608ca10849be3",
+      "sha256": "5982aace8e00346e9e76df7b3b17a2df45cac5b705e0460909b6537a262eadbf",
+      "bytes": 576128
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fieldtrip/fieldtrip/1dc3bf1d56f7641564e4dc2e9427fd2fd3140c80/template/sourcemodel/cortex_5124.surf.gii",
+      "blob": "2defa17ca14bbdacd55d5129d56acb8f059e86e7",
+      "sha256": "718414c4e3263696cf3977dc3fbb493661bee7d55f3ee7398203b1009bc04ff6",
+      "bytes": 134715
+    }
+  ]
+}

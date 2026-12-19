@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this software and cite the original OpenNeuro dataset separately when using its data."
+title: "Sleep Phase 233 — Does sleep EEG predict MRI phase at the same moment?"
+authors:
+  - family-names: Lima
+    given-names: Adriano
+version: "0.2.0"
+license: MIT
+repository-code: "https://github.com/Adrianolima01/sleep-phase-233"
+abstract: "Code for an exploratory response to Claude Conjecture 233. The analysis tests timing, field direction and the sensitivity of EEG-derived MRI phase predictions to spatial adjustment in three windows from two sleepers."
+keywords:
+  - EEG
+  - MRI phase
+  - sleep
+  - reproducibility
+references:
+  - type: data
+    title: "AMRI 16-N-0031 sleep1"
+    version: "2.0.3"
+    doi: "10.18112/openneuro.ds005127.v2.0.3"
+    authors:
+      - family-names: Picchioni
+        given-names: Dante
+      - family-names: Duyn
+        given-names: "Jeff H."
+      - family-names: "de Zwart"
+        given-names: "Jacco A."

@@ -1,0 +1,166 @@
+{
+  "environment": {
+    "system": "Windows",
+    "arch": "AMD64",
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "nibabel": "5.5.0"
+  },
+  "entry": "all",
+  "elapsed_seconds_this_command": 836.9,
+  "public_inputs": 230,
+  "input_bytes": 11892347792,
+  "selection_sha256": "e772fa7281d1b1bc0d4026e3d70690745141150423ccf3d2478642101452079a",
+  "historical_intermediates": {
+    "total": 59,
+    "byte_identical": 59,
+    "different": []
+  },
+  "comparisons": {
+    "inputs": {
+      "awake_effects.csv": {
+        "rows": 48,
+        "byte_identical": true
+      },
+      "sleep_crossfit.csv": {
+        "rows": 36,
+        "byte_identical": true
+      },
+      "sleep_distributed_shifts.csv": {
+        "rows": 2640,
+        "byte_identical": true
+      },
+      "sleep_effects.csv": {
+        "rows": 126,
+        "byte_identical": true
+      },
+      "sleep_prediction.csv": {
+        "rows": 9,
+        "byte_identical": true
+      },
+      "sleep_quality.csv": {
+        "rows": 3,
+        "byte_identical": true
+      },
+      "sleep_shifts.csv": {
+        "rows": 585,
+        "byte_identical": true
+      },
+      "sleep_sparse.csv": {
+        "rows": 6,
+        "byte_identical": true
+      },
+      "sleep_windows.csv": {
+        "rows": 3,
+        "byte_identical": true
+      }
+    },
+    "measured": {
+      "alignment.csv": {
+        "rows": 12,
+        "byte_identical": true
+      },
+      "axes.csv": {
+        "rows": 2,
+        "byte_identical": true
+      },
+      "context.csv": {
+        "rows": 4,
+        "byte_identical": true
+      },
+      "criteria.csv": {
+        "rows": 8,
+        "byte_identical": true
+      },
+      "direction.csv": {
+        "rows": 90,
+        "byte_identical": true
+      },
+      "direction_comparison.csv": {
+        "rows": 24,
+        "byte_identical": true
+      },
+      "direction_transfer.csv": {
+        "rows": 36,
+        "byte_identical": true
+      },
+      "held_predictions.csv": {
+        "rows": 12,
+        "byte_identical": true
+      },
+      "lags.csv": {
+        "rows": 15,
+        "byte_identical": true
+      },
+      "measurements.csv": {
+        "rows": 36,
+        "byte_identical": true
+      },
+      "spatial.csv": {
+        "rows": 42,
+        "byte_identical": true
+      },
+      "timing.csv": {
+        "rows": 12,
+        "byte_identical": true
+      }
+    },
+    "source": {
+      "source_limits.csv": {
+        "rows": 104,
+        "byte_identical": true
+      },
+      "source_metrics.csv": {
+        "rows": 416,
+        "byte_identical": true
+      }
+    },
+    "inputs/statistics.npz": {
+      "arrays": 51,
+      "equal_arrays": 51,
+      "byte_identical": true
+    },
+    "source/source_matrices.npz": {
+      "arrays": 5,
+      "equal_arrays": 5,
+      "byte_identical": true
+    },
+    "decision_and_means": true,
+    "figure_byte_identical": true,
+    "review_products.npz": {
+      "arrays": 18,
+      "equal_arrays": 18,
+      "byte_identical": true
+    },
+    "clock.csv": {
+      "rows": 26,
+      "byte_identical": true
+    },
+    "geometry.csv": {
+      "rows": 3,
+      "byte_identical": true
+    },
+    "spatial_steps.csv": {
+      "rows": 15,
+      "byte_identical": true
+    },
+    "field_controls.csv": {
+      "rows": 15,
+      "byte_identical": true
+    },
+    "timing_sensitivity.csv": {
+      "rows": 36,
+      "byte_identical": true
+    },
+    "orientation.csv": {
+      "rows": 12,
+      "byte_identical": true
+    },
+    "noise_scale.csv": {
+      "rows": 3,
+      "byte_identical": true
+    }
+  },
+  "scope": "Reanalysis of the same selected public files. This receipt is a local computation record."
+}
