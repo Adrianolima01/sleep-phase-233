@@ -1,0 +1,9 @@
+criterion,met
+valid_increments,True
+paired_recovery,True
+agreement,True
+exceeds_absolute_shift_threshold,False
+exceeds_abs_cycle,False
+improves_held_blocks,False
+beats_cycle_held,True
+improves_from_other_in_each,True

@@ -1,0 +1,2 @@
+# Verified runtime for the offline numerical audit, Python 3.12
+numpy==2.3.5

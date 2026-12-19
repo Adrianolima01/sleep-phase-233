@@ -1,0 +1,16 @@
+{
+  "scope": "Local records only. No independent time authority. Participant keys, scan metadata and numerical inputs omitted.",
+  "plan_frozen_utc": "2026-12-18T20:25:51+00:00",
+  "acquisition_started_utc": "2026-12-18T20:26:09+00:00",
+  "freeze_sha256": "8a1365392f9630c8fa52e10e0e2709d7a78aa5b068928ad4ae7efa4e7e5c91de",
+  "acquisition_receipt_sha256": "b535b805c1e38f1e5c21b2285cc41b4d9d47f95eda3bb191f808c19deceae2b2",
+  "original_plan_sha256": "af4a9fb524ae482ef28ebe3ff9ca3355eddf3f171648481c5d9d572c01f8a789",
+  "frozen_files_checked_at_export": 100,
+  "files_included": {
+    "provenance/frozen/engine.py": "c543acd1767cdf3910164ae8f6cfcf0c147ddb045d6c5203521d6ab58702b2a7",
+    "provenance/frozen/predict.py": "bbbdd76005b42317ae0b987df50941c0b0e7ba9c620690299250ed349005436a",
+    "provenance/frozen/distributed.py": "6a9da8268a7ce059657f4361c7998730948110a73ed90a0ec43c7b050aaadf98",
+    "provenance/frozen/decision.py": "e380c38d6baa1d5c7a120c02e848fbd8714d24326ffbb483c7d8f1bb1c11bb87",
+    "provenance/frozen/filters.py": "d7f13feddcab190fdbb6b24fa631153cfd173563294f184e532d8bfd817c96be"
+  }
+}

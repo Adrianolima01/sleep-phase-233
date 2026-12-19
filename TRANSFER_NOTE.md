@@ -1,0 +1,5 @@
+# Why compare transferred coefficients?
+
+This retrospective check follows the joint direction analysis. X explained more unique variation than Z in both people in the standard analysis, but X had opposite signs between people. Z kept its sign across both. Comparing unsigned fits overlooks this distinction.
+
+For each of X, Y and Z, take the mean joint slope from the other person's windows, fix it and score the reduction in target squared error against omitting that predictor. In both models, fit D and the two other axes in the target to isolate the predictor. This transfers only one slope. The target's remaining model uses its own data, so this differs from the four-fold evaluation. Show fixed +0.60 and -0.60 for each direction as controls. Keep the common D-only denominator, both spatial adjustments, each person's result and their equal-weighted mean. Repeat for principal angles. Do not select the preferred sign after the fact. No more sleep windows, timing changes or orientation choices enter this comparison.

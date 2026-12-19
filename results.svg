@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="419" viewBox="0 0 1056 419" role="img" aria-labelledby="title desc">
+<title id="title">The slope changes sign under stricter spatial adjustment</title>
+<desc id="desc">The 56-channel model has positive slopes in all three windows with standard adjustment and negative slopes with stricter adjustment. The first two windows are from the same person.</desc>
+<rect width="1056" height="419" rx="14" fill="#f7faf9"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="32.00" y="43" font-size="27" font-weight="700" text-anchor="start" fill="#122e39">The 56-channel slope changed sign in every window</text>
+<circle cx="40.00" cy="81" r="7" fill="#006b61"/>
+<text x="58.00" y="87" font-size="18" font-weight="600" text-anchor="start" fill="#006b61">Standard adjustment</text>
+<rect x="277.00" y="75" width="12" height="12" fill="#a33b1c"/>
+<text x="301.00" y="87" font-size="18" font-weight="600" text-anchor="start" fill="#a33b1c">Stricter adjustment</text>
+<text x="1024.00" y="87" font-size="16" font-weight="400" text-anchor="end" fill="#425c65">Secondary analysis  /  2 sleepers</text>
+<line x1="32.00" y1="109" x2="1024.00" y2="109" stroke="#cbd9db" stroke-width="1"/>
+<text x="32.00" y="143" font-size="14" font-weight="700" text-anchor="start" fill="#425c65">WINDOW</text>
+<text x="1020.00" y="143" font-size="14" font-weight="700" text-anchor="end" fill="#425c65">RETAINED¹</text>
+<line x1="343.00" y1="156" x2="343.00" y2="328" stroke="#81979c" stroke-width="2"/>
+<text x="343.00" y="143" font-size="16" font-weight="600" text-anchor="middle" fill="#425c65">0</text>
+<line x1="457.50" y1="156" x2="457.50" y2="328" stroke="#d4e1e1" stroke-width="1"/>
+<text x="457.50" y="143" font-size="16" font-weight="600" text-anchor="middle" fill="#425c65">10</text>
+<line x1="572.00" y1="156" x2="572.00" y2="328" stroke="#d4e1e1" stroke-width="1"/>
+<text x="572.00" y="143" font-size="16" font-weight="600" text-anchor="middle" fill="#425c65">20</text>
+<line x1="686.50" y1="156" x2="686.50" y2="328" stroke="#d4e1e1" stroke-width="1"/>
+<text x="686.50" y="143" font-size="16" font-weight="600" text-anchor="middle" fill="#425c65">30</text>
+<line x1="801.00" y1="156" x2="801.00" y2="328" stroke="#d4e1e1" stroke-width="1"/>
+<text x="801.00" y="143" font-size="16" font-weight="600" text-anchor="middle" fill="#425c65">40</text>
+<text x="32.00" y="190" font-size="18" font-weight="600" text-anchor="start" fill="#122e39">Sleeper 1, first</text>
+<line x1="308.88" y1="184" x2="831.88" y2="184" stroke="#91abae" stroke-width="3"/>
+<circle cx="831.88" cy="184" r="7" fill="#006b61"/>
+<rect x="302.88" y="178" width="12" height="12" fill="#a33b1c"/>
+<text x="845.88" y="190" font-size="18" font-weight="700" text-anchor="start" fill="#006b61">+42.70</text>
+<text x="294.88" y="190" font-size="18" font-weight="700" text-anchor="end" fill="#a33b1c">−2.98</text>
+<text x="1020.00" y="190" font-size="18" font-weight="600" text-anchor="end" fill="#122e39">83.2%</text>
+<text x="32.00" y="248" font-size="18" font-weight="600" text-anchor="start" fill="#122e39">Sleeper 1, second</text>
+<line x1="339.79" y1="242" x2="449.00" y2="242" stroke="#91abae" stroke-width="3"/>
+<circle cx="449.00" cy="242" r="7" fill="#006b61"/>
+<rect x="333.79" y="236" width="12" height="12" fill="#a33b1c"/>
+<text x="463.00" y="248" font-size="18" font-weight="700" text-anchor="start" fill="#006b61">+9.26</text>
+<text x="325.79" y="248" font-size="18" font-weight="700" text-anchor="end" fill="#a33b1c">−0.28</text>
+<text x="1020.00" y="248" font-size="18" font-weight="600" text-anchor="end" fill="#122e39">86.5%</text>
+<text x="32.00" y="306" font-size="18" font-weight="600" text-anchor="start" fill="#122e39">Sleeper 2</text>
+<line x1="289.68" y1="300" x2="407.25" y2="300" stroke="#91abae" stroke-width="3"/>
+<circle cx="407.25" cy="300" r="7" fill="#006b61"/>
+<rect x="283.68" y="294" width="12" height="12" fill="#a33b1c"/>
+<text x="421.25" y="306" font-size="18" font-weight="700" text-anchor="start" fill="#006b61">+5.61</text>
+<text x="275.68" y="306" font-size="18" font-weight="700" text-anchor="end" fill="#a33b1c">−4.66</text>
+<text x="1020.00" y="306" font-size="18" font-weight="600" text-anchor="end" fill="#122e39">89.3%</text>
+<line x1="32.00" y1="343" x2="1024.00" y2="343" stroke="#cbd9db" stroke-width="1"/>
+<text x="32.00" y="372" font-size="17" font-weight="400" text-anchor="start" fill="#425c65">Each line joins two fits to the same window. The horizontal scale gives the fitted phase slope.</text>
+<text x="32.00" y="398" font-size="16" font-weight="400" text-anchor="start" fill="#425c65">¹ Fraction of the adjusted predictor’s squared size remaining after the extra spatial controls.</text>
+</g>
+</svg>

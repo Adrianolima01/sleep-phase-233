@@ -1,0 +1,31 @@
+{
+  "embedding_isometry": 3.634705232000843e-15,
+  "retained_vertices": 19980,
+  "retained_triangles": 39326,
+  "component_0": 9929,
+  "eeg_basis_error": 6.880676796468836e-16,
+  "dipoli_basis_error": 5.942702328003074e-16,
+  "field_basis_error": 1.633655805204267e-15,
+  "gradient_embedding": 8.198607978391505e-16,
+  "reference_error": 0.0,
+  "length_0": {
+    "riesz_error": 1.4599275137293616e-16,
+    "constraint_error": 6.578639424234359e-17,
+    "min_cholesky_diagonal": 0.9999999999999988
+  },
+  "length_5": {
+    "riesz_error": 2.1147387792814396e-15,
+    "constraint_error": 7.180277721328062e-17,
+    "min_cholesky_diagonal": 0.6216455305852148
+  },
+  "length_10": {
+    "riesz_error": 5.026707208129504e-15,
+    "constraint_error": 7.167605928381834e-17,
+    "min_cholesky_diagonal": 0.42587615564202186
+  },
+  "length_20": {
+    "riesz_error": 1.1701655546227285e-14,
+    "constraint_error": 6.739484810211909e-17,
+    "min_cholesky_diagonal": 0.2528585250810152
+  }
+}
